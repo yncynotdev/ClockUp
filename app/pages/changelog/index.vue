@@ -3,8 +3,17 @@ import type { BlogPostProps } from "@nuxt/ui";
 
 const posts = ref<BlogPostProps[]>([
   {
+    date: "November 12, 2026",
+    title: "Introducing ClockUp 1.0",
+    description:
+      "ClockUp reaches its first stable release, bringing refined attendance workflows, stronger security, improved reliability, and a more polished experience.",
+    image: "/thumbnail/thumbnail.png",
+    to: "/changelog/1.x.x/introducing-clockup-v1",
+    badge: "v1.0.0",
+  },
+  {
     date: "October 28, 2026",
-    title: "Clien-Side Security Patches",
+    title: "Client-Side Security Patches",
     description:
       "Patched client-side credential handling, corrected vision-library integrity checks, and refined email verification and repository maintenance",
     image: "/thumbnail/thumbnail.png",
