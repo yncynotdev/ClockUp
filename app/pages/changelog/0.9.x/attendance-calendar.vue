@@ -7,5 +7,5 @@ definePageMeta({
 </script>
 
 <template>
-<DocsCard :content="content" />
+  <DocsCard :content="content" />
 </template>

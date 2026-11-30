@@ -34,8 +34,8 @@ const ui = {
     v-reveal
     as="section"
     headline="ClockUp"
-    title="Modern and friendly camera-based attendance."
-    description="Simplify attendance with fast, reliable clock-ins and clock-outs using face-based verification. Built for businesses that wants to migrate from paper-based to reliable and efficient way of recording attendances."
+    title="Ditch your bundy clock"
+    description="Simplify attendance with fast, reliable clock-ins and clock-outs powered by face-based verification. Built for businesses ready to move beyond manual attendance tracking."
     :links="links"
     :ui="ui"
   >

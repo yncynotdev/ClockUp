@@ -19,22 +19,22 @@
     "@comark/nuxt": "^0.7.0",
     "@nuxt/eslint": "^1.17.0",
     "@nuxt/image": "2.1.0",
-    "@nuxt/ui": "^4.12.2",
+    "@nuxt/ui": "^4.13.1",
     "@vueuse/nuxt": "^14.4.0",
     "better-sqlite3": "^13.2.0",
-    "motion-v": "^2.12.0",
-    "nuxt": "^4.6.4",
-    "simple-icons": "^16.38.0",
-    "vue": "^3.5.45",
-    "vue-router": "^5.5.1"
+    "motion-v": "^2.13.0",
+    "nuxt": "^4.7.0",
+    "simple-icons": "^16.39.0",
+    "vue": "^3.5.46",
+    "vue-router": "^5.5.3"
   },
   "devDependencies": {
-    "@iconify-json/lucide": "^1.2.156",
-    "@iconify-json/simple-icons": "^1.2.103",
+    "@iconify-json/lucide": "^1.2.161",
+    "@iconify-json/simple-icons": "^1.2.104",
     "@types/three": "^0.186.0",
     "three": "^0.186.1",
     "vite-plus": "catalog:",
-    "wrangler": "^4.164.0"
+    "wrangler": "^4.169.1"
   },
   "packageManager": "pnpm@12.5.1+sha512.e3f305bc784a2bc89f5ad3b6138889470fae8d2af5f36b61216ec91c2c3d64089775f9de38aac331044ea40f245cb0d5666392dfdf65824e1907ef6a2c62de5f"
 }

@@ -115,5 +115,3 @@ This milestone concludes the initial release-candidate cycle. Although version 1
 - Expanded backend unit testing and refined client code.
 - Stabilized the production deployment workflow.
 - Completed the initial release-candidate cycle.
-
----
