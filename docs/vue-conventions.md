@@ -13,4 +13,3 @@ Apply objective split triggers. Split the component if any condition is true:
 - It owns both orchestration/state and substantial presentational markup for multiple sections.
 - It has 3+ distinct UI sections (for example: form, filters, list, footer/status).
 - A template block is repeated or could become reusable (item rows, cards, list entries).
-

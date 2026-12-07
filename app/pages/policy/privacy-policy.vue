@@ -1,11 +1,10 @@
-<script setup>
+<script setup lang="ts">
 import content from "./privacy-policy.md?raw";
 
-definePageMeta({
-  layout: "policy",
-});
+const description =
+  "How ClockUp handles attendance records, camera verification images, and personal information with zero permanent biometric storage.";
 </script>
 
 <template>
-  <DocsCard :content="content" />
+  <PolicyDocument :content="content" :description="description" />
 </template>

@@ -1,6 +1,8 @@
 <script setup lang="ts">
 import type { ChangelogVersionProps } from "@nuxt/ui";
 
+const appConfig = useAppConfig();
+
 const versions = ref<ChangelogVersionProps[]>([
   {
     date: "2026-11-19",
@@ -132,18 +134,35 @@ const versions = ref<ChangelogVersionProps[]>([
 </script>
 
 <template>
-  <UPage>
-    <UPageHero
-      v-reveal
-      title="Changelog"
-      description="Follow the latest updates and improvements of ClockUp"
-      :ui="{
-        title: 'font-display font-normal',
-      }"
-    />
+  <AppDotMatrix class="min-h-full">
+    <section v-reveal class="border-b border-default py-14 sm:py-20">
+      <UContainer class="max-w-7xl">
+        <div class="max-w-2xl">
+          <div
+            class="inline-flex items-center gap-2 rounded-full border border-primary/25 bg-primary/10 px-3 py-1 text-xs font-medium text-primary"
+          >
+            <span class="size-1.5 rounded-full bg-primary" aria-hidden="true" />
+            <span>Latest release · v{{ appConfig.version }}</span>
+          </div>
 
-    <UPageBody :ui="{ base: 'mx-auto max-w-6xl px-6' }">
-      <UChangelogVersions :versions="versions" />
-    </UPageBody>
-  </UPage>
+          <h1
+            class="mt-6 font-display text-4xl leading-[1.08] font-normal tracking-[-0.03em] text-highlighted uppercase sm:text-5xl"
+          >
+            Changelog
+          </h1>
+
+          <p class="mt-4 text-base leading-relaxed text-toned sm:text-lg">
+            Follow the latest updates and improvements of ClockUp across attendance workflows,
+            security, and infrastructure.
+          </p>
+        </div>
+      </UContainer>
+    </section>
+
+    <section class="py-12 sm:py-16">
+      <UContainer class="max-w-7xl">
+        <UChangelogVersions :versions="versions" />
+      </UContainer>
+    </section>
+  </AppDotMatrix>
 </template>

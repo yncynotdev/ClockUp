@@ -3,36 +3,47 @@ const organizations = [
   {
     name: "Immaculate Conception Seminary",
     logo: "/orgs/ics-logo.jpeg",
+    description:
+      "Managing daily staff and community attendance with face-verified clock-ins and centralized reporting.",
   },
 ];
 </script>
 
 <template>
-  <UPageSection
-    id="organizations"
-    v-reveal
-    title="Organizations Using ClockUp"
-    description="ClockUp is currently being used by organizations to manage attendance."
-    :ui="{
-      root: 'py-16 sm:py-20 ',
-      title: 'font-display font-normal tracking-[-0.02em]',
-    }"
-  >
-    <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-      <UCard
+  <div id="organizations" v-reveal class="scroll-mt-24">
+    <h2 class="text-2xl font-bold tracking-tight text-highlighted sm:text-3xl">
+      Organizations using ClockUp
+    </h2>
+    <p class="mt-2 text-sm leading-relaxed text-toned sm:text-base">
+      Currently deployed to manage daily attendance and verified logs.
+    </p>
+
+    <div class="mt-6 space-y-4">
+      <div
         v-for="(organization, index) in organizations"
         :key="organization.name"
         v-reveal="revealAt(index)"
+        class="rounded-2xl border border-default bg-elevated/95 p-6 shadow-xs transition-colors hover:border-primary/40"
       >
-        <div class="flex items-center gap-4">
-          <NuxtImg
-            :src="organization.logo"
-            :alt="`${organization.name} logo`"
-            class="size-16 rounded-2xl bg-default object-contain p-2 ring ring-muted"
-          />
-          <p class="font-display text-sm text-highlighted">{{ organization.name }}</p>
+        <div class="flex items-center justify-between gap-4">
+          <div class="flex items-center gap-3.5">
+            <NuxtImg
+              :src="organization.logo"
+              :alt="`${organization.name} logo`"
+              class="size-11 shrink-0 rounded-xl bg-default object-contain p-1 ring ring-default"
+            />
+            <h3 class="text-base font-semibold text-highlighted">
+              {{ organization.name }}
+            </h3>
+          </div>
+
+          <UIcon name="i-lucide-arrow-up-right" class="size-4 shrink-0 text-primary" />
         </div>
-      </UCard>
+
+        <p class="mt-4 text-sm leading-relaxed text-toned">
+          {{ organization.description }}
+        </p>
+      </div>
     </div>
-  </UPageSection>
+  </div>
 </template>

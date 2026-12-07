@@ -1,59 +1,100 @@
-@import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Silkscreen:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=JetBrains+Mono:wght@400;500;600&family=Silkscreen:wght@400;700&display=swap");
 @import "tailwindcss" theme(static);
 @import "@nuxt/ui";
 
 @theme static {
   --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
   --font-display: "Silkscreen", ui-monospace, monospace;
-
-  /* --color-foam-50: #d5eaee; */
-  /* --color-foam-100: #c7e4e9; */
-  /* --color-foam-200: #b9dde3; */
-  /* --color-foam-300: #abd6de; */
-  /* --color-foam-400: #9ccfd8; */
-  /* --color-foam-500: #56949f; */
-  /* --color-foam-600: #4a7d87; */
-  /* --color-foam-700: #3f686f; */
-  /* --color-foam-800: #345258; */
-  /* --color-foam-900: #293e42; */
-  /* --color-foam-950: #1e2b2e; */
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
 }
 
-/* :root { */
-/*   --ui-radius: 0.95rem; */
-/*   --ui-success: #286983; */
-/*   --ui-bg: #faf4ed; */
-/*   --ui-bg-muted: #f4ede8; */
-/*   --ui-bg-elevated: #fffaf3; */
-/*   --ui-bg-accented: #f2e9e1; */
-/*   --ui-text: #464261; */
-/*   --ui-text-highlighted: #464261; */
-/*   --ui-text-toned: #797593; */
-/*   --ui-text-muted: #9893a5; */
-/*   --ui-border: #cecacd; */
-/*   --ui-border-muted: #dfdad9; */
-/*   --ui-border-accented: #56949f; */
-/* } */
+:root {
+  --ui-bg: #fafafa;
+  --ui-bg-muted: #f4f4f5;
+  --ui-bg-elevated: #ffffff;
+  --ui-bg-accented: #e4e4e7;
+  --ui-text: #3f3f46;
+  --ui-text-highlighted: #09090b;
+  --ui-text-toned: #52525b;
+  --ui-text-muted: #71717a;
+  --ui-border: #e4e4e7;
+  --ui-border-muted: #ececef;
+  --ui-border-accented: #0d9488;
+  --dot-matrix-color: rgba(24, 24, 27, 0.14);
+  --dot-matrix-glow-dot: rgba(13, 148, 136, 0.78);
+  --dot-matrix-glow-aura: rgba(20, 184, 166, 0.1);
+}
 
 .dark {
-  --ui-success: #3e8fb0;
-  --ui-bg: #232136;
-  --ui-bg-muted: #2a283e;
-  --ui-bg-elevated: #2a273f;
-  --ui-bg-accented: #393552;
-  --ui-text: #e0def4;
-  --ui-text-highlighted: #e0def4;
-  --ui-text-toned: #908caa;
-  --ui-text-muted: #6e6a86;
-  --ui-border: #56526e;
-  --ui-border-muted: #44415a;
-  --ui-border-accented: #9ccfd8;
+  --ui-bg: #080b0a;
+  --ui-bg-muted: #0f1412;
+  --ui-bg-elevated: #111715;
+  --ui-bg-accented: #19211e;
+  --ui-text: #d4d4d8;
+  --ui-text-highlighted: #fafafa;
+  --ui-text-toned: #a1a1aa;
+  --ui-text-muted: #71717a;
+  --ui-border: #232a27;
+  --ui-border-muted: #1b211f;
+  --ui-border-accented: #14b8a6;
+  --dot-matrix-color: rgba(255, 255, 255, 0.08);
+  --dot-matrix-glow-dot: rgba(45, 212, 191, 0.9);
+  --dot-matrix-glow-aura: rgba(45, 212, 191, 0.14);
 }
 
-/* ::selection { */
-/*   background: var(--ui-primary); */
-/*   color: var(--ui-bg); */
-/* } */
+.bg-dot-matrix {
+  background-color: var(--ui-bg);
+  background-image: radial-gradient(var(--dot-matrix-color) 1.15px, transparent 1.15px);
+  background-size: 20px 20px;
+}
+
+.bg-dot-matrix-glow {
+  background-image: radial-gradient(var(--dot-matrix-glow-dot) 1.45px, transparent 1.45px);
+  background-size: 20px 20px;
+  mask-image: radial-gradient(
+    220px circle at var(--mx, -999px) var(--my, -999px),
+    #000 0%,
+    rgba(0, 0, 0, 0.5) 45%,
+    transparent 75%
+  );
+  -webkit-mask-image: radial-gradient(
+    220px circle at var(--mx, -999px) var(--my, -999px),
+    #000 0%,
+    rgba(0, 0, 0, 0.5) 45%,
+    transparent 75%
+  );
+}
+
+.bg-dot-matrix-aura {
+  background: radial-gradient(
+    240px circle at var(--mx, -999px) var(--my, -999px),
+    var(--dot-matrix-glow-aura) 0%,
+    transparent 70%
+  );
+}
+
+.bg-dot-matrix-dark {
+  background-color: #070a09;
+  background-image: radial-gradient(rgba(45, 212, 191, 0.12) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+.bg-dot-matrix-dark-glow {
+  background-image: radial-gradient(rgba(45, 212, 191, 0.85) 1.35px, transparent 1.35px);
+  background-size: 22px 22px;
+  mask-image: radial-gradient(
+    220px circle at var(--mx, -999px) var(--my, -999px),
+    #000 0%,
+    rgba(0, 0, 0, 0.5) 45%,
+    transparent 75%
+  );
+  -webkit-mask-image: radial-gradient(
+    220px circle at var(--mx, -999px) var(--my, -999px),
+    #000 0%,
+    rgba(0, 0, 0, 0.5) 45%,
+    transparent 75%
+  );
+}
 
 html {
   scroll-behavior: smooth;

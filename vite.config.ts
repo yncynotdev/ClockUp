@@ -488,6 +488,9 @@ export default defineConfig({
     overrides: [
       {
         files: ["**/*.vue"],
+        globals: {
+          withDefaults: "readonly",
+        },
         rules: {
           "vue/no-arrow-functions-in-watch": "error",
           "vue/no-async-in-computed-properties": "error",
