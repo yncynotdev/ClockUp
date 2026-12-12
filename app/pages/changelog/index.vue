@@ -5,6 +5,15 @@ const appConfig = useAppConfig();
 
 const versions = ref<ChangelogVersionProps[]>([
   {
+    date: "2026-12-07",
+    title: "Flexible Attendance Cutoffs",
+    description:
+      "Introduced a cutoff range selector for more flexible attendance reporting, alongside minor interface refinements.",
+    image: "/thumbnail/thumbnail.png",
+    to: "/changelog/1.x.x/flexible-attendance-cutoffs",
+    badge: "v1.1.0",
+  },
+  {
     date: "2026-11-19",
     title: "Resource Optimization & Maintenance",
     description:

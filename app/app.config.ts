@@ -1,5 +1,5 @@
 export default defineAppConfig({
-  version: "1.0.1c",
+  version: "1.1.0",
   ui: {
     colors: {
       primary: "teal",
